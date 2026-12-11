@@ -4,10 +4,13 @@
 - **SMR:** Sistemas Microinformáticos y Redes.
 - **ASIR:** Administración de Sistemas Informáticos en Red (actualmente cursando).
 
-## 🚀 Proyectos
+## ☁️ Experiencia
+- **Cloud Computing:** experiencia práctica con Oracle Cloud Infrastructure (OCI).
 
-- **AnyMorph**
-- **ClanRush**
-- **Dropload**
+## 🚀 Proyectos
+- **AnyMorph:** conversor de archivos por lotes para Windows.
+- **ClanRush:** proyecto en desarrollo.
+- **CleanRush:** limpiador seguro de archivos temporales y cachés para Windows.
+- **DropLoad:** descargador de vídeo y audio para Windows con cola e historial.
 
 Iré añadiendo nuevos proyectos y actualizando esta sección a medida que avance con ellos.
